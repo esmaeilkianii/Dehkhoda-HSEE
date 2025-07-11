@@ -1,0 +1,8 @@
+{
+  "name": "Dehkhoda Sugarcane HSEE Management System",
+  "description": "A comprehensive offline-first system for managing Health, Safety, Environment, and Energy (HSEE) units for Dehkhoda Sugarcane Agro-Industry Co. This application handles staff management, medical visits, inventory, safety inspections, drills, training, and reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
